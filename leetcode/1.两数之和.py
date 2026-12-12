@@ -12,6 +12,14 @@ class Solution(object):
         :type target: int
         :rtype: List[int]
         """
-        
+        # 一次遍历：用字典记录「值 -> 下标」，边走边找补数
+        seen = {}
+        for i, num in enumerate(nums):
+            need = target - num
+            if need in seen:
+                return [seen[need], i]
+            seen[num] = i
+        return []
+
 # @lc code=end
 

@@ -1,0 +1,10 @@
+2026-12-12 10:23:45 INFO system boot completed
+2026-12-12 10:24:01 ERROR wifi auth failed ssid=OfficeAP
+2026-12-12 10:24:02 WARN signal strength low rssi=-78
+2026-12-12 10:24:15 INFO client connected mac=00:11:22:33:44:55
+2026-12-12 10:25:03 ERROR dhcp lease timeout client=00:11:22:33:44:55
+2026-12-12 10:25:30 ERROR wifi auth failed ssid=OfficeAP
+2026-12-12 10:26:10 WARN high cpu usage 92%
+2026-12-12 10:26:44 INFO firmware version check ok
+2026-12-12 10:27:05 WARN packet loss 3% on eth0
+2026-12-12 10:27:50 ERROR kernel oops at drivers/net/wlan
